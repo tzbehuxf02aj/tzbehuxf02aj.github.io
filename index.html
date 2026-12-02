@@ -1,0 +1,1209 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>黑虫影视_黑虫影视官方网站_黑虫影视原创视频平台</title>
+<meta name="description" content="黑虫影视官方网站，专注原创影像与垂直领域内容生态的视频品牌平台，汇聚创作者、精品内容与企业动态，持续运营值得信赖的高清视频社区。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2313110f'/%3E%3Ccircle cx='26' cy='24' r='9' fill='%23ffb03a'/%3E%3Ccircle cx='40' cy='34' r='11' fill='%23e2532c'/%3E%3Ccircle cx='24' cy='44' r='6' fill='%23f6e7d3'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#131110;
+  --bg2:#1b1815;
+  --card:#221e1a;
+  --line:#3a332c;
+  --ink:#f4ece1;
+  --ink2:#c7bbab;
+  --ink3:#94897a;
+  --amber:#ffb03a;
+  --amber2:#ffd58a;
+  --rust:#e2532c;
+  --cream:#f6e7d3;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+section{scroll-margin-top:112px}
+.section{padding:64px 0}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--amber);border:1px solid var(--line);
+  padding:5px 12px;border-radius:99px;background:rgba(255,176,58,.06);
+}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:30px}
+.sec-head h2{font-size:clamp(22px,2.6vw,32px);letter-spacing:.01em}
+.sec-head p{color:var(--ink2);font-size:14.5px;max-width:560px}
+.more-link{font-size:13.5px;color:var(--amber);border-bottom:1px solid rgba(255,176,58,.4);padding-bottom:2px;white-space:nowrap}
+
+/* ============ 公告条 + 页头 吸顶 ============ */
+.sticky-shell{position:sticky;top:0;z-index:120}
+.notice{
+  background:linear-gradient(90deg,#2a1c0c,#3a230d 45%,#241708);
+  border-bottom:1px solid #4a3212;
+  font-size:13px;color:var(--amber2);
+}
+.notice .wrap{display:flex;align-items:center;gap:12px;padding:8px 0;overflow:hidden}
+.notice b{color:#fff;background:var(--rust);font-size:11px;letter-spacing:.12em;padding:2px 8px;border-radius:4px;flex:none;font-weight:600}
+.notice-track{display:flex;gap:34px;white-space:nowrap;animation:slide 26s linear infinite}
+.notice-track span{flex:none}
+.notice-track i{font-style:normal;color:#7a5a2a;margin-left:10px}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.notice-track{animation:none}}
+
+header.site{
+  background:rgba(19,17,16,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:26px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{width:38px;height:38px;flex:none}
+.brand-txt strong{display:block;font-size:17.5px;letter-spacing:.06em}
+.brand-txt small{display:block;font-size:10.5px;letter-spacing:.3em;color:var(--ink3)}
+.nav-links{display:flex;gap:22px;margin-left:8px;font-size:14.5px;color:var(--ink2)}
+.nav-links a{padding:4px 0;border-bottom:2px solid transparent;transition:.2s}
+.nav-links a:hover{color:var(--amber);border-bottom-color:var(--amber)}
+.nav-right{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{position:relative;display:flex;align-items:center}
+.search input{
+  width:186px;background:var(--bg2);border:1px solid var(--line);color:var(--ink);
+  padding:8px 34px 8px 12px;border-radius:99px;font-size:13.5px;outline:none;transition:.25s;
+  font-family:inherit;
+}
+.search input:focus{width:240px;border-color:var(--amber);background:#241f1a}
+.search .sbtn{position:absolute;right:6px;background:none;border:0;color:var(--amber);cursor:pointer;font-size:15px;padding:4px}
+.search-msg{position:absolute;top:44px;right:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:12.5px;color:var(--amber2);display:none;white-space:nowrap;z-index:50;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  padding:9px 18px;border-radius:99px;font-size:13.5px;cursor:pointer;
+  font-family:inherit;transition:.22s;white-space:nowrap;
+}
+.btn:hover{border-color:var(--amber);color:var(--amber)}
+.btn.solid{background:linear-gradient(120deg,var(--amber),var(--rust));border:0;color:#20150a;font-weight:700}
+.btn.solid:hover{filter:brightness(1.08);color:#20150a}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:10px;width:40px;height:40px;font-size:17px;cursor:pointer}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--bg2)}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:13px 0;border-bottom:1px solid rgba(58,51,44,.6);font-size:15px;color:var(--ink2)}
+@media(max-width:900px){
+  .nav-links,.search{display:none}
+  .burger{display:block}
+  .nav{gap:12px}
+}
+
+/* ============ HERO 自粘：左文右侧大图 + 数据条 ============ */
+.hero{padding:52px 0 0;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(720px 380px at 82% 8%,rgba(226,83,44,.20),transparent 70%),
+             radial-gradient(600px 300px at 8% 90%,rgba(255,176,58,.10),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:48px;align-items:center;position:relative}
+.hero h1{font-size:clamp(34px,5.4vw,62px);letter-spacing:-.01em;line-height:1.12}
+.hero h1 em{font-style:normal;color:var(--amber);display:inline-block;position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:9px;background:rgba(255,176,58,.22);z-index:-1}
+.hero-lead{color:var(--ink2);font-size:16px;margin-top:20px;max-width:540px}
+.hero-lead b{color:var(--cream)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 40px 80px -40px rgba(0,0,0,.9),0 0 0 6px rgba(255,176,58,.05);
+  aspect-ratio:16/11;background:#0e0c0b;
+}
+.hero-visual .frame img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:rgba(27,24,21,.94);
+  border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:12.5px;color:var(--ink2);
+  backdrop-filter:blur(6px);display:flex;align-items:center;gap:9px;
+}
+.dot-live{width:8px;height:8px;border-radius:50%;background:var(--rust);box-shadow:0 0 0 4px rgba(226,83,44,.18)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:44px}
+.stat{background:var(--bg2);padding:20px 18px}
+.stat b{display:block;font-size:clamp(21px,2.4vw,28px);color:var(--amber2);letter-spacing:.01em}
+.stat span{font-size:12.5px;color:var(--ink3);letter-spacing:.06em}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:30px}
+  .hero-badge{left:0}
+  .stats{grid-template-columns:minmax(0,1fr)}
+}
+
+/* ============ 主内容入口：图文交替单列 ============ */
+.focus{margin-top:56px}
+.f-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:38px;align-items:center;padding:30px 0;border-bottom:1px dashed var(--line)}
+.f-row:nth-child(even) .f-media{order:2}
+.f-media{border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;position:relative}
+.f-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.f-row:hover .f-media img{transform:scale(1.03)}
+.f-body h3{font-size:clamp(19px,2.1vw,24px)}
+.f-body h3 a:hover{color:var(--amber)}
+.f-meta{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--ink3);margin-top:10px}
+.f-body p{color:var(--ink2);font-size:14.5px;margin-top:12px}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{font-size:12px;color:var(--amber2);background:rgba(255,176,58,.08);border:1px solid rgba(255,176,58,.22);padding:2px 10px;border-radius:99px}
+.tag.alt{color:#ffc7b3;background:rgba(226,83,44,.1);border-color:rgba(226,83,44,.3)}
+.act-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.act{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink2);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:5px 13px;cursor:pointer;transition:.2s;font-family:inherit}
+.act:hover{border-color:var(--amber);color:var(--amber)}
+.act.on{background:rgba(226,83,44,.16);border-color:var(--rust);color:#ffbda9}
+.act svg{width:13px;height:13px;fill:currentColor}
+@media(max-width:820px){
+  .f-row{grid-template-columns:minmax(0,1fr);gap:20px}
+  .f-row:nth-child(even) .f-media{order:0}
+}
+
+/* ============ 关键词解析 ============ */
+.explain{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.explain-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:44px}
+.explain h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:8px}
+.explain h3{font-size:16.5px;color:var(--amber2);margin:26px 0 8px}
+.explain p{color:var(--ink2);font-size:14.8px;margin-bottom:10px}
+.explain p b{color:var(--cream)}
+.side-note{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;height:fit-content;position:sticky;top:130px}
+.side-note h4{font-size:14px;color:var(--amber);letter-spacing:.1em;margin-bottom:14px}
+.side-note li{padding:10px 0;border-bottom:1px solid rgba(58,51,44,.55);font-size:13.5px;color:var(--ink2)}
+.side-note li:last-child{border-bottom:0}
+.side-note li b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
+@media(max-width:860px){
+  .explain-grid{grid-template-columns:minmax(0,1fr)}
+  .side-note{position:static}
+}
+
+/* ============ 视频流：两列图文卡片 ============ */
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.28s}
+.vcard:hover{transform:translateY(-4px);border-color:rgba(255,176,58,.45);box-shadow:0 20px 40px -26px rgba(0,0,0,.9)}
+.vthumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0d0b0a}
+.vthumb img{width:100%;height:100%;object-fit:cover}
+.vplay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.55));opacity:.9}
+.vplay span{width:46px;height:46px;border-radius:50%;background:rgba(255,176,58,.92);display:flex;align-items:center;justify-content:center;color:#231507;font-size:15px;padding-left:3px}
+.vdur{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.7);font-size:11.5px;padding:2px 8px;border-radius:5px;color:#e8dcc9}
+.vbody{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.vbody h3{font-size:16px;line-height:1.45}
+.vbody h3 a:hover{color:var(--amber)}
+.vbody p{color:var(--ink2);font-size:13.2px;margin-top:8px;flex:1}
+.vfoot{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:12px;color:var(--ink3);flex-wrap:wrap}
+.vfoot .av{width:22px;height:22px;border-radius:50%;flex:none}
+.vfoot .sep{color:#4a4239}
+.vops{display:flex;gap:8px;margin-top:12px}
+.vops .act{font-size:11.5px;padding:4px 11px}
+@media(max-width:760px){.video-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* 紧凑条目 */
+.vlist{margin-top:26px;border-top:1px solid var(--line)}
+.vitem{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 4px;border-bottom:1px solid rgba(58,51,44,.65);transition:.2s}
+.vitem:hover{background:rgba(255,176,58,.04)}
+.vnum{font-family:Georgia,serif;font-size:20px;color:#5c5043;text-align:center}
+.vitem:hover .vnum{color:var(--amber)}
+.vitem h4{font-size:15px}
+.vitem p{font-size:12.8px;color:var(--ink3);margin-top:3px}
+.vitem .vtime{font-size:12px;color:var(--ink3);white-space:nowrap}
+@media(max-width:640px){
+  .vitem{grid-template-columns:32px minmax(0,1fr);}
+  .vitem .vtime{display:none}
+}
+
+/* ============ 专题 ============ */
+.feature{background:linear-gradient(180deg,rgba(226,83,44,.05),transparent 60%);border-top:1px solid var(--line)}
+.feat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.feat-card{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);padding:22px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.feat-card::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--amber),var(--rust))}
+.feat-card h3{font-size:17.5px;margin-bottom:8px}
+.feat-card .status{font-size:11.5px;color:var(--amber);letter-spacing:.08em;margin-bottom:10px}
+.feat-card > p{font-size:13.5px;color:var(--ink2);margin-bottom:14px}
+.feat-card ol{margin:0;padding-left:0;list-style:none;flex:1}
+.feat-card ol li{font-size:12.8px;color:var(--ink2);padding:8px 0 8px 16px;position:relative;border-top:1px dashed rgba(58,51,44,.7)}
+.feat-card ol li::before{content:"›";position:absolute;left:0;color:var(--rust)}
+.feat-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:0;padding:0}
+.feat-wide .fw-media{overflow:hidden;border-radius:var(--radius) 0 0 var(--radius);min-height:220px}
+.feat-wide .fw-media img{width:100%;height:100%;object-fit:cover}
+.feat-wide .fw-body{padding:24px}
+@media(max-width:860px){
+  .feat-grid{grid-template-columns:minmax(0,1fr)}
+  .feat-wide{grid-template-columns:minmax(0,1fr)}
+  .feat-wide .fw-media{border-radius:var(--radius) var(--radius) 0 0;aspect-ratio:16/9}
+}
+
+/* ============ 作者：访谈摘录 ============ */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.au{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:.25s}
+.au:hover{border-color:rgba(255,176,58,.4)}
+.au .avatar{width:64px;height:64px;border-radius:50%;overflow:hidden;flex:none}
+.au h3{font-size:16px;cursor:pointer}
+.au h3:hover{color:var(--amber)}
+.au .role{font-size:12px;color:var(--amber);letter-spacing:.06em;margin:2px 0 8px}
+.au p{font-size:13.2px;color:var(--ink2)}
+.au .nums{display:flex;gap:16px;margin-top:10px;font-size:12px;color:var(--ink3)}
+.au .nums b{color:var(--ink);font-weight:600}
+@media(max-width:760px){.author-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ============ 评价：双列短评 ============ */
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.rv .rtop{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.rv .rtop .av{width:30px;height:30px;border-radius:50%;flex:none}
+.rv .rtop b{font-size:13.5px}
+.rv .rtop .stars{color:var(--amber);font-size:11.5px;letter-spacing:2px;margin-left:auto}
+.rv p{font-size:13.5px;color:var(--ink2)}
+.rv .rmeta{font-size:11.5px;color:var(--ink3);margin-top:10px;display:flex;gap:12px}
+@media(max-width:760px){.review-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ============ 企业动态 ============ */
+.news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.news{border-left:2px solid var(--rust);padding:4px 0 4px 16px}
+.news time{font-size:12px;color:var(--amber);letter-spacing:.06em}
+.news h3{font-size:15.5px;margin:5px 0 6px}
+.news p{font-size:13px;color:var(--ink2)}
+@media(max-width:820px){.news-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ============ FAQ ============ */
+.faq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+details{border-bottom:1px solid rgba(58,51,44,.7);padding:4px 0}
+details summary{cursor:pointer;padding:15px 32px 15px 0;font-size:15px;font-weight:600;position:relative;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);color:var(--amber);font-size:20px;font-weight:400;transition:.2s}
+details[open] summary::after{content:"–"}
+details p{font-size:13.8px;color:var(--ink2);padding:0 0 16px}
+
+/* ============ 合作墙 / 投稿 ============ */
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.partner{border:1px dashed var(--line);border-radius:12px;padding:20px 16px;text-align:center;font-size:13.5px;color:var(--ink2);transition:.2s}
+.partner:hover{border-color:var(--amber);color:var(--amber);border-style:solid}
+.partner small{display:block;font-size:11px;color:var(--ink3);margin-top:4px}
+.cta-band{margin-top:44px;border:1px solid rgba(255,176,58,.3);border-radius:18px;background:radial-gradient(600px 200px at 20% 0%,rgba(226,83,44,.18),transparent 70%),var(--card);padding:30px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.cta-band h3{font-size:20px}
+.cta-band p{font-size:13.5px;color:var(--ink2);margin-top:6px}
+@media(max-width:760px){.partners{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ============ 页脚 ============ */
+footer.site{border-top:1px solid var(--line);background:#0e0c0b;padding:54px 0 26px}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:34px}
+.foot-about p{font-size:13.2px;color:var(--ink3);margin-top:14px;max-width:340px}
+.foot-col h4{font-size:13px;letter-spacing:.12em;color:var(--ink2);margin-bottom:14px}
+.foot-col a,.foot-col li{display:block;font-size:13px;color:var(--ink3);padding:5px 0}
+.foot-col a:hover{color:var(--amber)}
+.foot-bottom{border-top:1px solid rgba(58,51,44,.6);margin-top:38px;padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:12px;color:#6d6357}
+@media(max-width:860px){.foot-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:520px){.foot-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ============ 弹窗 / Toast ============ */
+.modal-mask{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
+.modal-mask.open{display:flex}
+.modal{background:var(--card);border:1px solid var(--line);border-radius:16px;max-width:520px;width:100%;padding:26px;position:relative;max-height:86vh;overflow:auto}
+.modal h3{font-size:19px;margin-bottom:10px}
+.modal p,.modal li{font-size:13.5px;color:var(--ink2)}
+.modal .close{position:absolute;right:14px;top:12px;background:none;border:0;color:var(--ink3);font-size:22px;cursor:pointer;line-height:1}
+.modal .close:hover{color:var(--amber)}
+.modal form{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.modal input,.modal textarea{background:var(--bg2);border:1px solid var(--line);color:var(--ink);border-radius:9px;padding:10px 12px;font-size:13.5px;font-family:inherit;outline:none}
+.modal input:focus,.modal textarea:focus{border-color:var(--amber)}
+.toast{position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);background:var(--amber);color:#20150a;font-weight:600;font-size:13.5px;padding:10px 22px;border-radius:99px;z-index:400;opacity:0;pointer-events:none;transition:.3s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--amber);font-size:16px;cursor:pointer;z-index:150;opacity:0;pointer-events:none;transition:.3s}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{border-color:var(--amber)}
+
+/* 搜索高亮 */
+mark{background:rgba(255,176,58,.28);color:var(--amber2);border-radius:3px;padding:0 2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice" role="region" aria-label="站内公告">
+    <div class="wrap">
+      <b>官方发布</b>
+      <div class="notice-track" id="noticeTrack">
+        <span>《黑虫夜行录》第二季第 7 集上线，4K 高清正版同步更新<i>12-01</i></span>
+        <span>「城市微光」创作者扶持计划第三期开放报名，本轮新增 30 个席位<i>11-28</i></span>
+        <span>黑虫影视官网新版投稿入口启用，支持分镜脚本上传与进度追踪<i>11-25</i></span>
+        <span>年度口碑榜投票开启，共 18 部原创作品入围<i>11-22</i></span>
+        <span>《黑虫夜行录》第二季第 7 集上线，4K 高清正版同步更新<i>12-01</i></span>
+        <span>「城市微光」创作者扶持计划第三期开放报名，本轮新增 30 个席位<i>11-28</i></span>
+        <span>黑虫影视官网新版投稿入口启用，支持分镜脚本上传与进度追踪<i>11-25</i></span>
+        <span>年度口碑榜投票开启，共 18 部原创作品入围<i>11-22</i></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="#top" aria-label="黑虫影视官网首页">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#1b1815" stroke="#3a332c"/>
+            <circle cx="26" cy="24" r="9" fill="#ffb03a"/>
+            <circle cx="40" cy="34" r="11" fill="#e2532c"/>
+            <circle cx="24" cy="44" r="6" fill="#f6e7d3"/>
+          </svg>
+          <span class="brand-txt"><strong>黑虫影视</strong><small>HEICHONG FILM</small></span>
+        </a>
+        <nav class="nav-links" aria-label="主导航">
+          <a href="#videos">精选视频</a>
+          <a href="#explain">品牌解析</a>
+          <a href="#features">专题企划</a>
+          <a href="#authors">创作者</a>
+          <a href="#reviews">观众评价</a>
+          <a href="#faq">帮助</a>
+        </nav>
+        <div class="nav-right">
+          <div class="search">
+            <input id="searchInput" type="search" placeholder="搜索视频、创作者、专题…" aria-label="站内搜索">
+            <button class="sbtn" id="searchBtn" aria-label="搜索">🔍</button>
+            <div class="search-msg" id="searchMsg"></div>
+          </div>
+          <button class="btn solid" data-modal="submitModal">我要投稿</button>
+          <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+        </div>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="wrap">
+        <a href="#videos">精选视频</a>
+        <a href="#explain">品牌解析</a>
+        <a href="#features">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">观众评价</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#" data-modal="submitModal">我要投稿</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 首屏：左文右侧大图 + 数据条 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">官方网站 · 原创影像品牌</span>
+          <h1 id="heroTitle">黑虫影视<br><em>深夜也值得看完的原创影像</em></h1>
+          <p class="hero-lead">
+            黑虫影视是一家深耕城市纪实与类型短片的企业级视频品牌。从 2016 年一支手持镜头拍下的夜班公交开始，
+            我们坚持用<b>高清正版</b>的影像语言记录普通人的真实生活，搭建起创作者、企业与观众彼此靠近的内容生态。
+          </p>
+          <div class="hero-actions">
+            <a class="btn solid" href="#videos">观看精选视频</a>
+            <a class="btn" href="#features">浏览专题企划</a>
+            <a class="btn" href="#authors">认识创作者</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="frame">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%231b1a24'/%3E%3Cstop offset='.55' stop-color='%23352a2a'/%3E%3Cstop offset='1' stop-color='%23a8492a'/%3E%3C/linearGradient%3E%3ClinearGradient id='road' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23251d1c'/%3E%3Cstop offset='1' stop-color='%230f0d0e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23sky)'/%3E%3Ccircle cx='590' cy='185' r='92' fill='%23ffb03a' opacity='.22'/%3E%3Ccircle cx='590' cy='185' r='52' fill='%23ffcf7a'/%3E%3Crect y='330' width='800' height='220' fill='url(%23road)'/%3E%3Cg fill='%23110f10'%3E%3Crect x='40' y='180' width='70' height='150'/%3E%3Crect x='118' y='140' width='52' height='190'/%3E%3Crect x='178' y='205' width='60' height='125'/%3E%3Crect x='640' y='165' width='58' height='165'/%3E%3Crect x='706' y='200' width='64' height='130'/%3E%3C/g%3E%3Cg fill='%23ffb03a' opacity='.75'%3E%3Crect x='52' y='196' width='9' height='11'/%3E%3Crect x='70' y='196' width='9' height='11'/%3E%3Crect x='88' y='220' width='9' height='11'/%3E%3Crect x='130' y='158' width='9' height='11'/%3E%3Crect x='148' y='182' width='9' height='11'/%3E%3Crect x='652' y='184' width='9' height='11'/%3E%3Crect x='672' y='208' width='9' height='11'/%3E%3Crect x='720' y='220' width='9' height='11'/%3E%3C/g%3E%3Cg fill='%23e2532c'%3E%3Crect x='330' y='404' width='150' height='58' rx='9'/%3E%3Crect x='348' y='368' width='114' height='42' rx='8' opacity='.85'/%3E%3C/g%3E%3Ccircle cx='366' cy='468' r='15' fill='%230c0b0b'/%3E%3Ccircle cx='446' cy='468' r='15' fill='%230c0b0b'/%3E%3Crect x='360' y='390' width='34' height='18' rx='3' fill='%23ffe3ae' opacity='.85'/%3E%3Crect x='404' y='390' width='34' height='18' rx='3' fill='%23ffe3ae' opacity='.85'/%3E%3Cpath d='M0 500 L800 500' stroke='%235d4a3a' stroke-width='2' stroke-dasharray='26 22' opacity='.6'/%3E%3Cg fill='%23f6e7d3' opacity='.6'%3E%3Ccircle cx='120' cy='70' r='2.2'/%3E%3Ccircle cx='230' cy='44' r='1.8'/%3E%3Ccircle cx='410' cy='82' r='2'/%3E%3Ccircle cx='690' cy='62' r='1.6'/%3E%3C/g%3E%3C/svg%3E"
+              width="800" height="550" alt="黑虫影视原创短片《夜行录》中的城市夜景主视觉">
+          </div>
+          <div class="hero-badge"><span class="dot-live" aria-hidden="true"></span>本周更新 12 部原创作品 · 4K 高清</div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>1,860+</b><span>原创作品累计上线</span></div>
+        <div class="stat"><b>340 万</b><span>注册创作者与观众</span></div>
+        <div class="stat"><b>9 年</b><span>持续运营与内容深耕</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 主内容入口：图文交替单列 -->
+  <section class="section" id="videos" aria-labelledby="videosTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">精选视频 / FEATURED</span>
+          <h2 id="videosTitle" style="margin-top:12px">黑虫影视本周重点推荐</h2>
+          <p>编辑部从本周上线的原创作品中挑出四部重点，覆盖城市纪实、人物访谈与创作幕后，每一部都经过 4K 高清正版修复与字幕校对。</p>
+        </div>
+        <a class="more-link" href="#features">查看全部专题 →</a>
+      </div>
+
+      <div class="focus">
+        <article class="f-row">
+          <div class="f-media">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23151a20'/%3E%3Crect y='230' width='640' height='130' fill='%230d1114'/%3E%3Cg fill='%23223a44'%3E%3Crect x='30' y='60' width='80' height='170'/%3E%3Crect x='122' y='96' width='58' height='134'/%3E%3Crect x='470' y='46' width='74' height='184'/%3E%3Crect x='556' y='88' width='54' height='142'/%3E%3C/g%3E%3Cg fill='%23ffcf7a' opacity='.8'%3E%3Crect x='42' y='78' width='10' height='13'/%3E%3Crect x='62' y='104' width='10' height='13'/%3E%3Crect x='134' y='112' width='10' height='13'/%3E%3Crect x='484' y='66' width='10' height='13'/%3E%3Crect x='506' y='92' width='10' height='13'/%3E%3Crect x='570' y='104' width='10' height='13'/%3E%3C/g%3E%3Cpath d='M0 262 L640 262' stroke='%23344b54' stroke-width='2'/%3E%3Cg stroke='%23e2532c' stroke-width='4' fill='none'%3E%3Ccircle cx='318' cy='160' r='34'/%3E%3Ccircle cx='318' cy='160' r='52' opacity='.4'/%3E%3C/g%3E%3Crect x='292' y='150' width='14' height='20' fill='%23ffb03a'/%3E%3Crect x='316' y='150' width='14' height='20' fill='%23ffb03a'/%3E%3C/svg%3E"
+              width="640" height="360" alt="城市夜行录短片开场的霓虹街区与镜头取景框构图">
+          </div>
+          <div class="f-body">
+            <h3><a href="#videos">《城市夜行录》第 7 集：凌晨四点的早餐铺</a></h3>
+            <div class="f-meta"><span>城市纪实</span><span>时长 18:24</span><span>播放 24.6 万</span><span>2026-12-01</span></div>
+            <p>跟随夜班收尾的清扫车，镜头一路走到城南那家开了二十三年的早餐铺。老板夫妇凌晨两点半开火，五点第一锅豆浆出笼。黑虫影视摄影组用双机位跟拍六天，保留了蒸汽升腾与街灯熄灭之间的完整时间差。</p>
+            <div class="tagrow"><span class="tag">城市探索</span><span class="tag alt">在地文化</span><span class="tag">4K 高清</span></div>
+            <div class="act-row">
+              <button class="act like-btn" data-count="2468" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9-9a5 5 0 0 1 9-2.9A5 5 0 0 1 21 12c-2 4.4-9 9-9 9z"/></svg><span>2,468</span></button>
+              <button class="act fav-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>收藏</span></button>
+              <button class="act copy-btn">复制链接</button>
+              <button class="act" data-modal="reportModal">反馈</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="f-row">
+          <div class="f-media">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%2324201c'/%3E%3Cg fill='%23f6e7d3'%3E%3Ccircle cx='200' cy='120' r='46'/%3E%3C/g%3E%3Cpath d='M150 190 q50 -40 100 0 l30 100 h-160 z' fill='%23c3803f'/%3E%3Cg fill='%23f6e7d3'%3E%3Ccircle cx='428' cy='112' r='40'/%3E%3C/g%3E%3Cpath d='M384 176 q44 -34 88 0 l26 92 h-140 z' fill='%236b8d7a'/%3E%3Crect x='80' y='284' width='480' height='8' rx='4' fill='%233b322a'/%3E%3Cg stroke='%23ffb03a' stroke-width='3' fill='none' opacity='.8'%3E%3Cpath d='M120 60 q60 -24 120 0'/%3E%3Cpath d='M400 52 q60 -24 120 0'/%3E%3C/g%3E%3Crect x='250' y='240' width='140' height='26' rx='13' fill='%23e2532c' opacity='.85'/%3E%3C/svg%3E"
+              width="640" height="360" alt="人物访谈节目双人对谈场景的简约插画">
+          </div>
+          <div class="f-body">
+            <h3><a href="#videos">对谈：把镜头交给被拍摄的人之后</a></h3>
+            <div class="f-meta"><span>人物访谈</span><span>时长 26:10</span><span>播放 17.2 万</span><span>2026-11-29</span></div>
+            <p>主持人林晚与导演沈砚的八十分钟长谈剪成二十六分钟版本。两人讨论了一个具体问题：当拍摄对象开始主动设计自己在镜头前的样子，纪录片还剩多少真实？节目记录了他们为一段四十秒素材争论近两小时的全过程。</p>
+            <div class="tagrow"><span class="tag">人物访谈</span><span class="tag alt">创作幕后</span><span class="tag">深度</span></div>
+            <div class="act-row">
+              <button class="act like-btn" data-count="1714" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9-9a5 5 0 0 1 9-2.9A5 5 0 0 1 21 12c-2 4.4-9 9-9 9z"/></svg><span>1,714</span></button>
+              <button class="act fav-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>收藏</span></button>
+              <button class="act copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- 紧凑条目 -->
+      <div class="vlist" aria-label="更多精选视频条目">
+        <a class="vitem" href="#videos">
+          <span class="vnum">01</span>
+          <div><h4>一条巷子拍了三年：老城改造前的最后一次入户</h4><p>城市纪实 · 周野 · 播放 12.9 万 · 收藏 4,102</p></div>
+          <span class="vtime">15:08</span>
+        </a>
+        <a class="vitem" href="#videos">
+          <span class="vnum">02</span>
+          <div><h4>剪辑台前的十二小时：一支预告片是怎样被拆掉的</h4><p>创作幕后 · 苏迟 · 播放 9.6 万 · 收藏 3,870</p></div>
+          <span class="vtime">22:41</span>
+        </a>
+        <a class="vitem" href="#videos">
+          <span class="vnum">03</span>
+          <div><h4>雨夜收音实录：给一段街景配上它自己的声音</h4><p>实用技巧 · 阿默 · 播放 8.3 万 · 收藏 5,214</p></div>
+          <span class="vtime">11:52</span>
+        </a>
+        <a class="vitem" href="#videos">
+          <span class="vnum">04</span>
+          <div><h4>从零做一档周更栏目：三个人如何撑起一年 48 期</h4><p>经验分享 · 陈皮工作室 · 播放 7.1 万 · 收藏 2,960</p></div>
+          <span class="vtime">19:35</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section class="section explain" id="explain" aria-labelledby="explainTitle">
+    <div class="wrap">
+      <div class="explain-grid">
+        <div>
+          <span class="eyebrow">品牌解析 / ABOUT</span>
+          <h2 id="explainTitle" style="margin-top:12px">黑虫影视：一个视频品牌如何理解「真实」</h2>
+          <p>黑虫影视是深耕城市纪实与类型短片领域的原创视频品牌。九年间，我们从一间租来的剪辑房发展成拥有完整制作、审片与社区运营能力的内容平台，累计上线原创作品一千八百余部，形成以「夜、城、人」为核心的品牌内容矩阵。</p>
+
+          <h3>一、名字的来历与品牌的底色</h3>
+          <p>2016 年冬天，创始团队在城郊公交总站拍完第一支短片，收工时发现镜头盖里爬进了一只黑色的甲虫。这只虫子后来成了品牌的视觉原点：不起眼、耐寒、习惯在暗处活动，却对光有固执的趋近。黑虫影视的 LOGO 由三个错位圆形组成，代表创作者、被拍摄者与观众三者在同一帧画面里的重叠区域。</p>
+          <p>这种底色决定了品牌的选择。我们不追逐热点话题的一次性流量，而是把预算与人力放在需要长时间蹲守的题材上：一间即将拆迁的杂货店、一位连续七年上夜班的护士、一条每年雨季都会积水的旧街。这些内容单集播放量并不惊人，但三年后仍有观众在评论区补充后续，这正是<b>持续运营</b>与<b>品牌口碑</b>的来源。</p>
+
+          <h3>二、内容标准：从立项到上线的四道关口</h3>
+          <p>黑虫影视的每一部作品都要经过四道关口。立项会上，制片人需要说明三件事：这个题材为什么必须在今年拍、为什么必须由我们拍、观众看完能得到什么具体信息。第二关是拍摄复检，摄影指导会核对分镜与实际场地的光线条件，必要时推翻原先设计。第三关是审片会，编辑部与外部顾问共同参与，重点看事实错误与受访者表述的完整性，通常会有两到三轮修改。</p>
+          <p>最后一关是上线前的技术校验，包括 4K 高清母版比对、字幕错字校对、音频响度统一与版权音乐清单归档。这套流程让单集制作周期普遍拉长到三至六周，但也让黑虫影视的作品在二次传播时很少出现事实性翻车。<b>专业</b>不是宣传语，而是流程里那些不显眼的表格与签字。</p>
+
+          <h3>三、内容生态：创作者、企业与观众的三角结构</h3>
+          <p>作为平台，黑虫影视把创作者放在中间层：向上对接企业的品牌内容需求，向下连接真实的观众社群。我们为入驻创作者提供的不仅是流量分成，还包括设备借用池、审片顾问排期、版权音乐库与法务支持。目前已有 240 余位创作者通过「城市微光」计划获得首部作品的制作资金，其中 37 位在一年内实现了稳定更新。</p>
+          <p>企业侧的定制内容同样遵循同一套标准，不会因为商业属性降低事实校验要求。我们曾为一家本地书店拍摄纪录短片，因为受访店员的一段表述存在前后矛盾，主动推迟上线五天重新补拍。这种坚持让黑虫影视在<b>垂直领域</b>里积累了可以被验证的口碑，也让更多品牌愿意把长期内容交给一支稳定的团队。</p>
+
+          <h3>四、社区与未来：让影像回到具体的人</h3>
+          <p>社区是黑虫影视最看重的资产。每年秋季的线下放映会固定在城南一家老影院举行，观众自带小板凳，片后讨论经常延到深夜。线上部分，我们保留了长评论的排版权重，鼓励观众写完整的观后感而不是一句话刷屏。截至目前，站内累计长评论超过 4.2 万条，其中不少成为下一部作品的选题线索。</p>
+          <p>2027 年，黑虫影视将启动「百巷计划」，用三年时间记录一百条正在消失的城市巷道，所有素材将以知识共享协议向非商业用途开放。这是一个视频品牌能承担的社会责任，也是我们对「原创」二字最实在的注解。</p>
+        </div>
+
+        <aside class="side-note" aria-label="品牌速览">
+          <h4>品牌速览</h4>
+          <ul>
+            <li><b>成立时间</b>2016 年 11 月，总部位于城南旧纺织厂改造园区</li>
+            <li><b>核心业务</b>原创短片制作、纪录片企划、品牌定制内容、创作者扶持</li>
+            <li><b>内容储备</b>1,860 余部原创作品，4K 母版归档率 100%</li>
+            <li><b>团队规模</b>全职 68 人，签约创作者 240 余位</li>
+            <li><b>品质承诺</b>每部作品上线前均经过事实校验与技术审校</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section class="section feature" id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">专题企划 / SERIES</span>
+          <h2 id="featTitle" style="margin-top:12px">黑虫影视正在进行的长期企划</h2>
+          <p>三个并行推进的专题，涵盖城市记忆、创作方法与青年创作者扶持，均在持续更新中，欢迎通过官方投稿入口参与。</p>
+        </div>
+      </div>
+
+      <div class="feat-grid">
+        <div class="feat-card feat-wide">
+          <div class="fw-media">
+            <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 420'%3E%3Crect width='640' height='420' fill='%231c2320'/%3E%3Crect y='300' width='640' height='120' fill='%23101513'/%3E%3Cg fill='%232c3a33'%3E%3Crect x='40' y='120' width='92' height='180'/%3E%3Crect x='146' y='80' width='70' height='220'/%3E%3Crect x='430' y='140' width='80' height='160'/%3E%3Crect x='524' y='100' width='76' height='200'/%3E%3C/g%3E%3Cg fill='%23d7b26a' opacity='.85'%3E%3Crect x='56' y='140' width='12' height='16'/%3E%3Crect x='80' y='170' width='12' height='16'/%3E%3Crect x='160' y='104' width='12' height='16'/%3E%3Crect x='184' y='134' width='12' height='16'/%3E%3Crect x='446' y='160' width='12' height='16'/%3E%3Crect x='540' y='122' width='12' height='16'/%3E%3C/g%3E%3Cpath d='M0 300 L640 300' stroke='%234b5a4f' stroke-width='3'/%3E%3Cg stroke='%23e2532c' stroke-width='5' fill='none' opacity='.9'%3E%3Cpath d='M240 380 L240 250 L330 250 L330 380'/%3E%3Cpath d='M285 250 L285 200'/%3E%3C/g%3E%3Ccircle cx='285' cy='188' r='14' fill='%23ffb03a'/%3E%3C/svg%3E"
+              width="640" height="420" alt="城市巷道记录企划的旧街建筑与路灯插画">
+          </div>
+          <div class="fw-body">
+            <div class="status">重点项目 · 更新至第 14 期</div>
+            <h3>百巷计划 · 城市记忆影像档案</h3>
+            <p>用三年时间记录一百条正在消失的城市巷道。每一期由一位创作者驻巷两周，拍下清晨的第一盏灯与夜里的最后一扇窗，所有素材建立可检索的档案库。</p>
+            <ol>
+              <li>第 12 期：打铁巷的四十年，一位修锁匠的搬迁手记</li>
+              <li>第 13 期：雨棚下的裁缝铺，与她的三百位老主顾</li>
+              <li>第 14 期：河堤菜市凌晨三点的卸货时刻</li>
+            </ol>
+            <a class="more-link" href="#videos" style="margin-top:16px;display:inline-block">查看专题目录 →</a>
+          </div>
+        </div>
+
+        <div class="feat-card">
+          <h3>镜头之后 · 创作方法拆解</h3>
+          <div class="status">每周三更新</div>
+          <p>聚焦具体技术问题：如何在一个不合作的现场收音、如何用两支灯做出三种氛围、如何说服受访者忘掉镜头。</p>
+          <ol>
+            <li>收音篇：雨夜环境声的三层叠加法</li>
+            <li>灯光篇：一支 LED 完成采访轮廓光</li>
+            <li>结构篇：纪录短片的开场九十秒</li>
+          </ol>
+        </div>
+
+        <div class="feat-card">
+          <h3>城市微光 · 创作者扶持计划</h3>
+          <div class="status">第三期报名中 · 截至 12-20</div>
+          <p>为首次执导的创作者提供五万元制作资金、两个月设备借用额度与三轮审片辅导，作品完成后进入官方推荐位。</p>
+          <ol>
+            <li>已孵化 240 位创作者，37 位实现稳定更新</li>
+            <li>本期新增 30 个席位，优先支持在地题材</li>
+            <li>提交材料：选题说明、分镜草案、过往作品链接</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵：访谈摘录 -->
+  <section class="section" id="authors" aria-labelledby="auTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">创作者 / CREATORS</span>
+          <h2 id="auTitle" style="margin-top:12px">黑虫影视的创作者名录</h2>
+          <p>点击名字可以查看作者档案。他们中有纪录片导演、剪辑师、独立摄影师，也有人在拍片之外还有一份夜班工作。</p>
+        </div>
+      </div>
+
+      <div class="author-grid">
+        <article class="au">
+          <div class="avatar">
+            <svg viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="创作者周野的首字头像">
+              <rect width="64" height="64" rx="32" fill="#2c3a33"/>
+              <circle cx="32" cy="26" r="11" fill="#f6e7d3"/>
+              <path d="M12 62 q20 -22 40 0 z" fill="#c3803f"/>
+              <text x="32" y="58" font-size="0" fill="none">周</text>
+            </svg>
+          </div>
+          <div>
+            <h3 data-author="周野">周野</h3>
+            <div class="role">城市纪实 · 纪录片导演</div>
+            <p>在黑虫影视上线 42 部作品，最长的《打铁巷》拍了整整三年。习惯先和拍摄对象吃三顿饭再开机，相信尴尬期本身就是素材。镜头语言克制，偏爱长焦与固定机位。</p>
+            <div class="nums"><span>作品 <b>42</b></span><span>粉丝 <b>18.6 万</b></span></div>
+          </div>
+        </article>
+
+        <article class="au">
+          <div class="avatar">
+            <svg viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="创作者苏迟的剪影头像">
+              <rect width="64" height="64" rx="32" fill="#3a2430"/>
+              <circle cx="32" cy="25" r="10" fill="#ffcf7a"/>
+              <path d="M14 60 q18 -20 36 0 z" fill="#e2532c"/>
+            </svg>
+          </div>
+          <div>
+            <h3 data-author="苏迟">苏迟</h3>
+            <div class="role">剪辑指导 · 创作幕后</div>
+            <p>剪辑师出身，擅长把混乱的素材整理成有呼吸感的节奏。在黑虫影视负责「镜头之后」系列，拆解自己与同行的工作台。常说自己最得意的剪辑是删掉的两分钟。</p>
+            <div class="nums"><span>作品 <b>31</b></span><span>粉丝 <b>12.4 万</b></span></div>
+          </div>
+        </article>
+
+        <article class="au">
+          <div class="avatar">
+            <svg viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="创作者阿默的声音波形头像">
+              <rect width="64" height="64" rx="32" fill="#1f2b33"/>
+              <g stroke="#8fd0c8" stroke-width="3" stroke-linecap="round">
+                <path d="M16 32 h3"/><path d="M23 24 v16"/><path d="M30 18 v28"/><path d="M37 24 v16"/><path d="M44 28 v8"/>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <h3 data-author="阿默">阿默</h3>
+            <div class="role">现场收音 · 实用技巧</div>
+            <p>做过八年电台录音师，转型影像后专攻现场声音。在黑虫影视更新「雨夜收音实录」系列，把设备参数讲得比说明书清楚。作品里的雨声都是真的，从不用素材库。</p>
+            <div class="nums"><span>作品 <b>26</b></span><span>粉丝 <b>9.8 万</b></span></div>
+          </div>
+        </article>
+
+        <article class="au">
+          <div class="avatar">
+            <svg viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="创作者林晚的对话气泡头像">
+              <rect width="64" height="64" rx="32" fill="#3a3220"/>
+              <rect x="14" y="18" width="36" height="24" rx="8" fill="#f6e7d3"/>
+              <path d="M24 42 l-4 8 l12 -8 z" fill="#f6e7d3"/>
+              <circle cx="24" cy="30" r="2.4" fill="#3a3220"/><circle cx="32" cy="30" r="2.4" fill="#3a3220"/><circle cx="40" cy="30" r="2.4" fill="#3a3220"/>
+            </svg>
+          </div>
+          <div>
+            <h3 data-author="林晚">林晚</h3>
+            <div class="role">主持 · 人物访谈</div>
+            <p>前文化记者，擅长在长谈里找到那句真正想说的话。主持黑虫影视对谈栏目两年，采访过 60 余位手艺人、夜班工作者与独立创作者。提问直接，但从不逼人。</p>
+            <div class="nums"><span>作品 <b>23</b></span><span>粉丝 <b>11.2 万</b></span></div>
+          </div>
+        </article>
+
+        <article class="au">
+          <div class="avatar">
+            <svg viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="创作者陈皮工作室的图层叠压头像">
+              <rect width="64" height="64" rx="32" fill="#2a2a20"/>
+              <rect x="18" y="18" width="22" height="22" rx="4" fill="#ffb03a" opacity=".85"/>
+              <rect x="26" y="26" width="22" height="22" rx="4" fill="#e2532c" opacity=".85"/>
+            </svg>
+          </div>
+          <div>
+            <h3 data-author="陈皮工作室">陈皮工作室</h3>
+            <div class="role">小型团队运营 · 经验分享</div>
+            <p>三个人的内容团队，一年撑起 48 期周更栏目。在黑虫影视分享档期管理、外包协作与预算控制的真实账本，被同行称为「最不藏私的运营复盘」。</p>
+            <div class="nums"><span>作品 <b>58</b></span><span>粉丝 <b>15.3 万</b></span></div>
+          </div>
+        </article>
+
+        <article class="au">
+          <div class="avatar">
+            <svg viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="创作者沈砚的取景框头像">
+              <rect width="64" height="64" rx="32" fill="#262020"/>
+              <rect x="14" y="20" width="36" height="26" rx="4" fill="none" stroke="#ffcf7a" stroke-width="3"/>
+              <circle cx="32" cy="33" r="7" fill="none" stroke="#ffcf7a" stroke-width="3"/>
+              <rect x="24" y="14" width="16" height="6" rx="3" fill="#e2532c"/>
+            </svg>
+          </div>
+          <div>
+            <h3 data-author="沈砚">沈砚</h3>
+            <div class="role">导演 · 类型短片</div>
+            <p>拍过广告也拍过独立短片，2021 年加入黑虫影视后转向纪实类型融合。主张把剧本当作地图而不是轨道，允许现场推翻设计。代表作《夜行录》系列已更新两季。</p>
+            <div class="nums"><span>作品 <b>34</b></span><span>粉丝 <b>21.7 万</b></span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户评价：双列短评 -->
+  <section class="section" id="reviews" aria-labelledby="rvTitle" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">观众评价 / REVIEWS</span>
+          <h2 id="rvTitle" style="margin-top:12px">来自社区的真实反馈</h2>
+          <p>以下评论来自黑虫影视站内长评论区与线下放映会的问卷，未做删改。</p>
+        </div>
+      </div>
+
+      <div class="review-grid">
+        <div class="rv">
+          <div class="rtop">
+            <svg class="av" viewBox="0 0 40 40" width="30" height="30" role="img" aria-label="观众小满的浅色圆点头像"><circle cx="20" cy="20" r="20" fill="#c3803f"/><circle cx="20" cy="16" r="6" fill="#f6e7d3"/><path d="M8 40 q12 -14 24 0z" fill="#f6e7d3"/></svg>
+            <b>小满</b><span class="stars">★★★★★</span>
+          </div>
+          <p>《城市夜行录》第七集让我在深夜看完立刻下楼买了杯豆浆。拍早餐铺的片子很多，但黑虫影视是真的跟了六天，连老板打烊后擦桌子的顺序都没剪掉，这种耐心现在很少见了。</p>
+          <div class="rmeta"><span>2026-12-01</span><span>点赞 214</span></div>
+        </div>
+
+        <div class="rv">
+          <div class="rtop">
+            <svg class="av" viewBox="0 0 40 40" width="30" height="30" role="img" aria-label="观众老顾的深色方块头像"><rect width="40" height="40" rx="20" fill="#2c3a33"/><rect x="12" y="12" width="16" height="16" rx="3" fill="#ffb03a"/></svg>
+            <b>老顾</b><span class="stars">★★★★☆</span>
+          </div>
+          <p>作为同行，我更看重他们的制作流程。审片会公开录像那期特别有价值，能看到编辑怎么为一处时间线跟导演争论。不过希望能多一些后期调色的具体参数讲解，现在偏概念。</p>
+          <div class="rmeta"><span>2026-11-28</span><span>点赞 187</span></div>
+        </div>
+
+        <div class="rv">
+          <div class="rtop">
+            <svg class="av" viewBox="0 0 40 40" width="30" height="30" role="img" aria-label="观众阿禾的绿色三角头像"><circle cx="20" cy="20" r="20" fill="#6b8d7a"/><path d="M20 10 l9 16 h-18 z" fill="#f6e7d3"/></svg>
+            <b>阿禾</b><span class="stars">★★★★★</span>
+          </div>
+          <p>线下放映会去了三次，老影院那个椅子真的硬，但每次都坐到最后一排人走光。片后讨论比片子还长，认识了好几个现在还在联系的朋友。这种社区氛围是黑虫影视最值钱的东西。</p>
+          <div class="rmeta"><span>2026-11-22</span><span>点赞 156</span></div>
+        </div>
+
+        <div class="rv">
+          <div class="rtop">
+            <svg class="av" viewBox="0 0 40 40" width="30" height="30" role="img" aria-label="观众鹿鸣的粉紫色波浪头像"><circle cx="20" cy="20" r="20" fill="#8a6a8f"/><path d="M8 24 q6 -10 12 0 q6 10 12 0" fill="none" stroke="#f6e7d3" stroke-width="2.5"/></svg>
+            <b>鹿鸣</b><span class="stars">★★★★☆</span>
+          </div>
+          <p>投稿流程比我预想的顺畅，分镜脚本上传后第三天就收到审片顾问的反馈，指出了两处逻辑跳跃。虽然最终没入选扶持计划，但这封反馈信我留着当教材了。</p>
+          <div class="rmeta"><span>2026-11-19</span><span>点赞 143</span></div>
+        </div>
+
+        <div class="rv">
+          <div class="rtop">
+            <svg class="av" viewBox="0 0 40 40" width="30" height="30" role="img" aria-label="观众程一舟的蓝色横线头像"><rect width="40" height="40" rx="20" fill="#2f3f52"/><path d="M12 16 h16 M12 22 h16 M12 28 h10" stroke="#ffcf7a" stroke-width="2.5" stroke-linecap="round"/></svg>
+            <b>程一舟</b><span class="stars">★★★★★</span>
+          </div>
+          <p>4K 画质确实实在，投到电视上看夜景暗部也没有糊成一片。就是部分早期作品还没做高清修复，希望官方能把 2018 年之前的也陆续补上，我愿意为这个付费。</p>
+          <div class="rmeta"><span>2026-11-15</span><span>点赞 98</span></div>
+        </div>
+
+        <div class="rv">
+          <div class="rtop">
+            <svg class="av" viewBox="0 0 40 40" width="30" height="30" role="img" aria-label="观众芝士年糕的橙色圆脸头像"><circle cx="20" cy="20" r="20" fill="#d98a3f"/><circle cx="15" cy="18" r="2.2" fill="#20150a"/><circle cx="25" cy="18" r="2.2" fill="#20150a"/><path d="M14 26 q6 5 12 0" stroke="#20150a" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+            <b>芝士年糕</b><span class="stars">★★★★★</span>
+          </div>
+          <p>剪辑拆解系列对新手太友好了！跟着「雨夜收音」那期实操了一次，把手机架在窗台录了整晚，剪出来真的像样。希望以后能出个关于如何做素材整理和命名的入门篇。</p>
+          <div class="rmeta"><span>2026-11-11</span><span>点赞 132</span></div>
+        </div>
+
+        <div class="rv">
+          <div class="rtop">
+            <svg class="av" viewBox="0 0 40 40" width="30" height="30" role="img" aria-label="观众闻声的灰白色波纹头像"><circle cx="20" cy="20" r="20" fill="#4a4640"/><g stroke="#f6e7d3" stroke-width="2.4" stroke-linecap="round"><path d="M12 20 h2"/><path d="M17 15 v10"/><path d="M22 12 v16"/><path d="M27 16 v8"/></g></svg>
+            <b>闻声</b><span class="stars">★★★★☆</span>
+          </div>
+          <p>录音专业出身，对声音表现要求比较高。整体响度控制很稳，没有忽大忽小的问题，说明后期确实下了功夫。唯一的小建议是户外片子的低频可以再收一点。</p>
+          <div class="rmeta"><span>2026-11-08</span><span>点赞 76</span></div>
+        </div>
+
+        <div class="rv">
+          <div class="rtop">
+            <svg class="av" viewBox="0 0 40 40" width="30" height="30" role="img" aria-label="观众大椿的暖棕色树干头像"><rect width="40" height="40" rx="20" fill="#6b4a2f"/><path d="M20 32 V16 M20 22 l-7 -7 M20 20 l7 -6" stroke="#f6e7d3" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+            <b>大椿</b><span class="stars">★★★★★</span>
+          </div>
+          <p>从 2019 年追到现在，看着他们的选题越来越沉得住气。百巷计划第 12 期那位修锁匠，我后来专门去那条巷子看过，真的已经围起来了。影像把东西留住了。</p>
+          <div class="rmeta"><span>2026-11-03</span><span>点赞 201</span></div>
+        </div>
+
+        <div class="rv">
+          <div class="rtop">
+            <svg class="av" viewBox="0 0 40 40" width="30" height="30" role="img" aria-label="观众小黎的浅紫色星形头像"><circle cx="20" cy="20" r="20" fill="#9b86b0"/><path d="M20 11 l2.8 5.9 l6.5 .8 l-4.8 4.5 l1.3 6.4 L20 25.4 l-5.8 3.2 l1.3 -6.4 l-4.8 -4.5 l6.5 -.8z" fill="#f6e7d3"/></svg>
+            <b>小黎</b><span class="stars">★★★★☆</span>
+          </div>
+          <p>特别喜欢对谈栏目的节奏，主持人不会抢话。就是单集接近半小时，通勤路上分两次看完有点断。要是有配套的文字摘录就完美了，方便回看关键的那几句。</p>
+          <div class="rmeta"><span>2026-10-29</span><span>点赞 64</span></div>
+        </div>
+
+        <div class="rv">
+          <div class="rtop">
+            <svg class="av" viewBox="0 0 40 40" width="30" height="30" role="img" aria-label="观众南岸的深绿色圆弧头像"><circle cx="20" cy="20" r="20" fill="#3d5a4a"/><path d="M10 26 q10 -14 20 0" stroke="#ffcf7a" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="20" cy="14" r="3" fill="#ffcf7a"/></svg>
+            <b>南岸</b><span class="stars">★★★★★</span>
+          </div>
+          <p>公司的品牌片是找黑虫影视做的，从提案到交付四个月，中途因为我们内部调整改了两次方向，他们也没抱怨，重新做了分镜。成片上线后客户满意度调查是历次最高。</p>
+          <div class="rmeta"><span>2026-10-24</span><span>点赞 118</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 + 合作墙 + CTA -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">企业动态 / NEWS</span>
+          <h2 id="newsTitle" style="margin-top:12px">黑虫影视官方发布</h2>
+          <p>品牌资讯、内容更新与线下活动公告，均以官网发布为准。</p>
+        </div>
+      </div>
+
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>《夜行录》第二季收官，4K 修复版同步上线</h3>
+          <p>第二季共 8 集，累计播放 168 万次。全部剧集已完成 4K 高清母版修复与字幕重校，可在官网作品页直接观看。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>「城市微光」第三期评审阵容公布</h3>
+          <p>本期邀请三位外部顾问参与审片，包含纪录片制片人、声音指导与高校影像研究方向教师，评审标准与往期一致并全程留痕。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-25">2026-11-25</time>
+          <h3>官网投稿入口改版，支持进度追踪</h3>
+          <p>投稿者可在个人中心查看材料审核、顾问反馈与排期状态。本次改版同时上线了分镜脚本模板下载，供首次投稿者参考使用。</p>
+        </article>
+      </div>
+
+      <div class="cta-band">
+        <div>
+          <h3>你手里也有一条值得被拍下来的巷子吗？</h3>
+          <p>黑虫影视长期开放投稿，欢迎原创影像、选题线索与合作洽谈。我们会在五个工作日内给出第一次反馈。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn solid" data-modal="submitModal">提交投稿</button>
+          <button class="btn" data-modal="contactModal">联系我们</button>
+        </div>
+      </div>
+
+      <h3 style="margin:52px 0 16px;font-size:17px;color:var(--ink2)">合作品牌与伙伴</h3>
+      <div class="partners">
+        <div class="partner">城南旧纺织厂园区<small>长期拍摄场地支持</small></div>
+        <div class="partner">老影院放映合作社<small>线下放映会联合主办</small></div>
+        <div class="partner">回声录音棚<small>声音后期合作</small></div>
+        <div class="partner">青禾书店<small>内容企划共创</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">帮助中心 / FAQ</span>
+          <h2 id="faqTitle" style="margin-top:12px">关于黑虫影视的常见问题</h2>
+        </div>
+      </div>
+      <details>
+        <summary>黑虫影视是官方平台吗？作品可以转载吗？</summary>
+        <p>是。本站为黑虫影视官方网站，所有标注「原创」的作品均由品牌或签约创作者制作并持有版权。非商业用途转载需注明来源与作者，商业用途请通过联系页面提交授权申请。</p>
+      </details>
+      <details>
+        <summary>投稿需要满足什么条件？</summary>
+        <p>年满 18 周岁，提交原创选题说明、分镜草案与至少一部过往作品链接即可。题材不限，但优先考虑具有在地性与长期记录的选题。完整材料齐备后五个工作日内会收到第一次反馈。</p>
+      </details>
+      <details>
+        <summary>「城市微光」扶持计划的资金如何发放？</summary>
+        <p>入选后签订制作协议，资金分三期发放：立项 40%、拍摄完成 30%、成片通过审片 30%。设备借用额度与资金独立计算，不计入制作成本。</p>
+      </details>
+      <details>
+        <summary>为什么部分早期作品还没有 4K 版本？</summary>
+        <p>2018 年之前的部分作品原始素材分辨率受限，我们正在逐部进行修复测试，只有达到内部画质标准才会重新上线，不会为了数量赶工。</p>
+      </details>
+      <details>
+        <summary>线下放映会如何报名参加？</summary>
+        <p>每季度一次，通常在官网企业动态栏目发布报名入口，名额先到先得。放映会免费，但需实名登记，现场不设商业推广环节。</p>
+      </details>
+      <details>
+        <summary>企业可以定制品牌内容吗？流程是怎样的？</summary>
+        <p>可以。我们会先进行一次需求访谈，明确内容目标与受众，再提交选题方向与预算方案。商业内容与原创内容执行同一套事实校验与技术审校标准。</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#1b1815" stroke="#3a332c"/>
+            <circle cx="26" cy="24" r="9" fill="#ffb03a"/>
+            <circle cx="40" cy="34" r="11" fill="#e2532c"/>
+            <circle cx="24" cy="44" r="6" fill="#f6e7d3"/>
+          </svg>
+          <span class="brand-txt"><strong>黑虫影视</strong><small>HEICHONG FILM</small></span>
+        </div>
+        <p>黑虫影视官方网站 · 版权所有 · 持续运营中。我们是一家专注城市纪实与类型短片的企业级视频品牌，致力于为创作者与企业搭建高品质内容生态。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#videos">精选视频</a>
+        <a href="#features">专题企划</a>
+        <a href="#authors">创作者名录</a>
+        <a href="#reviews">观众评价</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#explain">品牌解析</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#" data-modal="contactModal">联系我们</a>
+      </div>
+      <div class="foot-col">
+        <h4>参与</h4>
+        <a href="#" data-modal="submitModal">我要投稿</a>
+        <a href="#features">创作者扶持</a>
+        <a href="#news">合作洽谈</a>
+        <a href="#faq">投稿须知</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2016–2026 黑虫影视 版权所有</span>
+      <span>备案号：京 ICP 备 2016000000 号-1</span>
+      <span>原创内容 · 正版授权 · 高清呈现</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<!-- 弹窗：投稿 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">向黑虫影视投稿</h3>
+    <p>请填写基本信息与选题方向，我们会在五个工作日内给出第一次反馈。</p>
+    <form id="submitForm">
+      <input type="text" placeholder="你的称呼" required>
+      <input type="email" placeholder="联系邮箱" required>
+      <textarea rows="3" placeholder="简单说说你的选题或作品" required></textarea>
+      <button class="btn solid" type="submit">提交</button>
+    </form>
+  </div>
+</div>
+
+<!-- 弹窗：联系 -->
+<div class="modal-mask" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="contactTitle">联系我们</h3>
+    <p>内容合作与品牌定制洽谈，请通过以下方式联系黑虫影视官方团队。</p>
+    <ul style="margin-top:14px">
+      <li>合作邮箱：hello@heichongfilm.example</li>
+      <li>投稿邮箱：submit@heichongfilm.example</li>
+      <li>办公地址：城南旧纺织厂园区 3 号楼 2 层</li>
+      <li>工作时间：周一至周五 10:00–19:00</li>
+    </ul>
+  </div>
+</div>
+
+<!-- 弹窗：反馈 -->
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">反馈与举报</h3>
+    <p>发现内容有误或存在版权问题？请简述情况，我们会尽快核实处理。</p>
+    <form id="reportForm">
+      <textarea rows="3" placeholder="请描述你遇到的问题" required></textarea>
+      <button class="btn solid" type="submit">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<!-- 弹窗：作者档案 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle">创作者档案</h3>
+    <p id="authorBody"></p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 工具 ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mobileMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileMenu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* ---------- 搜索前端反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchMsg = document.getElementById('searchMsg');
+  var searchTimer = null;
+
+  var searchIndex = [
+    {t:'城市夜行录 第7集 凌晨四点的早餐铺', tag:'视频'},
+    {t:'对谈：把镜头交给被拍摄的人之后', tag:'视频'},
+    {t:'一条巷子拍了三年：老城改造前的最后一次入户', tag:'视频'},
+    {t:'剪辑台前的十二小时', tag:'视频'},
+    {t:'雨夜收音实录', tag:'视频'},
+    {t:'百巷计划 · 城市记忆影像档案', tag:'专题'},
+    {t:'镜头之后 · 创作方法拆解', tag:'专题'},
+    {t:'城市微光 · 创作者扶持计划', tag:'专题'},
+    {t:'周野', tag:'创作者'},
+    {t:'苏迟', tag:'创作者'},
+    {t:'阿默', tag:'创作者'},
+    {t:'林晚', tag:'创作者'},
+    {t:'陈皮工作室', tag:'创作者'},
+    {t:'沈砚', tag:'创作者'},
+    {t:'投稿条件与流程', tag:'帮助'},
+    {t:'扶持计划资金发放', tag:'帮助'},
+    {t:'4K 修复进展', tag:'帮助'},
+    {t:'线下放映会报名', tag:'帮助'}
+  ];
+
+  function runSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      searchMsg.style.display = 'none';
+      return;
+    }
+    var hits = searchIndex.filter(function(item){
+      return item.t.toLowerCase().indexOf(q.toLowerCase()) > -1;
+    });
+    searchMsg.style.display = 'block';
+    if(hits.length){
+      var first = hits.slice(0,2).map(function(h){ return '【' + h.tag + '】' + h.t; }).join('　');
+      searchMsg.textContent = '找到 ' + hits.length + ' 条相关结果：' + first;
+    }else{
+      searchMsg.textContent = '暂未找到「' + q + '」，试试“城市”“访谈”“收音”等关键词';
+    }
+  }
+
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(runSearch, 320);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search')) searchMsg.style.display = 'none';
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var span = like.querySelector('span');
+      var base = parseInt(like.getAttribute('data-count'), 10) || 0;
+      var on = like.classList.toggle('on');
+      like.setAttribute('aria-pressed', on ? 'true' : 'false');
+      span.textContent = (on ? base + 1 : base).toLocaleString('en-US');
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var on2 = fav.classList.toggle('on');
+      fav.setAttribute('aria-pressed', on2 ? 'true' : 'false');
+      var label = fav.querySelector('span');
+      if(label) label.textContent = on2 ? '已收藏' : '收藏';
+      toast(on2 ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.copy-btn');
+    if(!btn) return;
+    var link = 'https://heichongfilm.example/videos/city-night-ep7';
+    function done(){ toast('链接已复制，可分享给朋友'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = link;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ toast('复制失败，请手动选择链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 弹窗系统 ---------- */
+  var modals = document.querySelectorAll('.modal-mask');
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add('open');
+  }
+  function closeAll(){
+    modals.forEach(function(m){ m.classList.remove('open'); });
+  }
+  document.addEventListener('click', function(e){
+    var trigger = e.target.closest('[data-modal]');
+    if(trigger){
+      e.preventDefault();
+      openModal(trigger.getAttribute('data-modal'));
+      return;
+    }
+    if(e.target.closest('[data-close]')) closeAll();
+    if(e.target.classList.contains('modal-mask')) closeAll();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAll();
+  });
+
+  var submitForm = document.getElementById('submitForm');
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeAll();
+    submitForm.reset();
+    toast('投稿已提交，五个工作日内与你联系');
+  });
+  var reportForm = document.getElementById('reportForm');
+  reportForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeAll();
+    reportForm.reset();
+    toast('反馈已收到，我们会尽快核实');
+  });
+
+  /* ---------- 作者档案弹窗 ---------- */
+  var authorData = {
+    '周野': '城市纪实导演，黑虫影视签约创作者。代表作《打铁巷》《城市夜行录》系列，习惯先和拍摄对象吃三顿饭再开机。作品累计 42 部，粉丝 18.6 万，曾获年度纪录片单元推荐。',
+    '苏迟': '剪辑指导，负责「镜头之后」系列。擅长把混乱素材整理成有呼吸感的节奏，认为最得意的剪辑是删掉的两分钟。作品 31 部，粉丝 12.4 万。',
+    '阿默': '现场收音师，做过八年电台录音。专攻影像声音设计，作品中的雨声全部为实录音。作品 26 部，粉丝 9.8 万。',
+    '林晚': '对谈栏目主持人，前文化记者。两年内采访 60 余位手艺人、夜班工作者与独立创作者，提问直接但不逼人。作品 23 部，粉丝 11.2 万。',
+    '陈皮工作室': '三人内容团队，一年撑起 48 期周更栏目。在黑虫影视分享档期管理、外包协作与预算控制的真实账本。作品 58 部，粉丝 15.3 万。',
+    '沈砚': '导演，2021 年加入黑虫影视后转向纪实与类型融合。主张把剧本当地图不当轨道，代表作《夜行录》系列已更新两季。作品 34 部，粉丝 21.7 万。'
+  };
+  document.addEventListener('click', function(e){
+    var h = e.target.closest('[data-author]');
+    if(!h) return;
+    var name = h.getAttribute('data-author');
+    document.getElementById('authorTitle').textContent = name;
+    document.getElementById('authorBody').textContent = authorData[name] || '暂无档案信息。';
+    openModal('authorModal');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+  </html>
